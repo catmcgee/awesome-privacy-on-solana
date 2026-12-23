@@ -139,6 +139,7 @@ Privacy-First DeFi on Solana. Transfer privately with ShadowWire. Swap across ch
 - [Light Protocol](https://github.com/Lightprotocol/light-protocol) - ZK compression for scalability + privacy
 - [groth16-solana](https://github.com/Lightprotocol/groth16-solana) - Groth16 verifier by Light Protocol
 - [Arcium SDK](https://docs.arcium.com/) - MPC development framework
+- [Shielded Sol](https://www.shieldedsol.com) - live TVL tracker for Solana privacy protocols, with a shielded SOL/USDC breakdown, history and a free public API
 
 ---
 
